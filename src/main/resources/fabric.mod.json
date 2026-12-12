@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "blox_fruits",
+  "version": "1.0.0",
+  "name": "Blox Fruits",
+  "description": "Roblox Blox Fruits tarz\u0131 meyve sistemi: /froll, /luck, seviye ve \u00f6zel g\u00fc\u00e7ler.",
+  "authors": [
+    "NexusAI"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.nexusai.blox_fruits.BloxFruitsMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
